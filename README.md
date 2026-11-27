@@ -162,6 +162,6 @@ Update v2.0:
 
 The mod you need compatibility for isn't there? **Open a suggestion on [GitHub](https://github.com/Fyoncle/Cube-ish-Buckets-Compats/issues)!**
 
-[![Kinetic Hosting](https://github.com/Fyoncle/Elysium-Days/blob/main/kinetic_banner.png?raw=true)](https://billing.kinetichosting.com/aff.php?aff=1616)
+[![Kinetic Hosting](https://raw.githubusercontent.com/Fyoncle/Elysium-Days/main/kinetic_banner.png)](https://billing.kinetichosting.com/aff.php?aff=1616)
 
 </div>
